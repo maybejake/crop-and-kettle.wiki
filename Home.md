@@ -4,3 +4,4 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes! Th
 * 
 
 # Items
+* [Cooking Pot](https://github.com/maybejake/crop-and-kettle/wiki/Cooking-Pot)
