@@ -2,5 +2,6 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes! Th
 
 # Blocks
 * [Cooking Pot](https://github.com/maybejake/crop-and-kettle/wiki/Cooking-Pot)
+* [Cutting Board & Knife](https://github.com/maybejake/crop-and-kettle/wiki/Cutting-Board-&-Knife)
 
 # Items
