@@ -15,3 +15,6 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes! Th
 * [Scythes](https://github.com/maybejake/crop-and-kettle/wiki/Scythes)
 * [Chef Hat](https://github.com/maybejake/crop-and-kettle/wiki/Chef-Hat)
 * [Wine](https://github.com/maybejake/crop-and-kettle/wiki/Wine)
+
+# Addons
+Want to make a datapack that adds new recipes to any Crop & Kettle's new blocks? Want to add Crop & Kettle compatibility to your datapack? Then checkout the [addons page](https://github.com/maybejake/crop-and-kettle/wiki/Addons)!
