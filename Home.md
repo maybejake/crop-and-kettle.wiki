@@ -13,3 +13,4 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes! Th
 # Items
 * [Cookbook](https://github.com/maybejake/crop-and-kettle/wiki/Cookbook)
 * [Scythes](https://github.com/maybejake/crop-and-kettle/wiki/Scythes)
+* [Chef Hat](https://github.com/maybejake/crop-and-kettle/wiki/Chef-Hat)
