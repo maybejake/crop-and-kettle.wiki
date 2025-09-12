@@ -12,6 +12,6 @@ Press `Escape` > `Data Packs...` > `Crop & Kettle` > `Settings`
 <img width="472" height="224" alt="swYAOd0eLG" src="https://github.com/user-attachments/assets/600bc443-b604-44d1-b93c-84eac287b2f5" />
 
 # UI Screenshots
-<img width="2560" height="1369" alt="image" src="https://github.com/user-attachments/assets/806078f5-5bd1-45b0-a939-b779d26adeee" />
-<img width="2560" height="1369" alt="image" src="https://github.com/user-attachments/assets/a6e2dd1f-1ba2-474e-979c-52adc0076ccc" />
+<img alt="image" src="https://github.com/user-attachments/assets/806078f5-5bd1-45b0-a939-b779d26adeee" />
+<img alt="image" src="https://github.com/user-attachments/assets/a6e2dd1f-1ba2-474e-979c-52adc0076ccc" />
 
