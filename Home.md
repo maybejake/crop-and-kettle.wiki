@@ -4,5 +4,6 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes! Th
 * [Cooking Pot](https://github.com/maybejake/crop-and-kettle/wiki/Cooking-Pot)
 * [Cutting Board & Knife](https://github.com/maybejake/crop-and-kettle/wiki/Cutting-Board-&-Knife)
 * [Mixing Bowl](https://github.com/maybejake/crop-and-kettle/wiki/Mixing-Bowl)
+* [Faucet](https://github.com/maybejake/crop-and-kettle/wiki/Faucet)
 
 # Items
