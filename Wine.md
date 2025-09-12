@@ -3,7 +3,7 @@ Wine is made using the distiller and basin! Each wine in Crop & Kettle has a uni
 # Recipes
 |   |Wine|Effect|
 |---|---|---|
-| <img width="32" height="32" alt="blazing_wine" src="https://github.com/user-attachments/assets/d6c56e76-9d54-4852-8cd0-6c431d6d06d0" /> | Blazing Wine | 1 minute of fire resistence, increased by 1 minute per year aged |
+| <img alt="blazing_wine" src="https://github.com/user-attachments/assets/d6c56e76-9d54-4852-8cd0-6c431d6d06d0" /> | Blazing Wine | 1 minute of fire resistence, increased by 1 minute per year aged |
 | <img width="32" height="32" alt="blessing_wine" src="https://github.com/user-attachments/assets/42b48d90-da4e-40ca-b1f1-94fb33183b52" /> | Blessing Wine | 1 minute of luck, increased by 1 minute per year aged, amplification increases every 10 years to a maximum of 3 |
 | <img width="32" height="32" alt="breezing_wine" src="https://github.com/user-attachments/assets/46345cf2-1add-4660-930d-d870af40a088" /> | Breezing Wine | 1 minute of speed and jump boost, increased by 1 minute per year aged, amplification increases every 10 years, no cap |
 | <img width="32" height="32" alt="chorus_wine" src="https://github.com/user-attachments/assets/51da4f43-2a43-4746-8d8b-0442f16bc342" /> | Chorus Wine | Teleports the player 32 blocks in a random direction, increased by 32 blocks per year aged |
