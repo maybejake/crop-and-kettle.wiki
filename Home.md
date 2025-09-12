@@ -7,5 +7,6 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes! Th
 * [Faucet](https://github.com/maybejake/crop-and-kettle/wiki/Faucet)
 * [Distiller & Basin](https://github.com/maybejake/crop-and-kettle/wiki/Distiller-&-Basin)
 * [Calendar](https://github.com/maybejake/crop-and-kettle/wiki/Calendar)
+* [Wine Rack](https://github.com/maybejake/crop-and-kettle/wiki/Wine-Rack)
 
 # Items
