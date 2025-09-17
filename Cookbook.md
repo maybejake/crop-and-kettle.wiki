@@ -12,6 +12,8 @@ Press `Escape` > `Data Packs...` > `Crop & Kettle` > `Settings`
 ### Navigation
 The cookbook has several features that make navigating it much easier than a normal book! The tabs on the right let you quickly navigate to each section in the cookbook. Also, if an ingredient in a recipe has another recipe in the cookbook, clicking on that ingredient will take you to the recipe for the ingredient!
 
+Your current page is also saved after closing the book, so you will be on the same page when you open it again.
+
 # Recipe
 <img width="472" height="224" alt="swYAOd0eLG" src="https://github.com/user-attachments/assets/600bc443-b604-44d1-b93c-84eac287b2f5" />
 
