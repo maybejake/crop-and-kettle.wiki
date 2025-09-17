@@ -9,7 +9,7 @@ The example addon below adds new recipes to every block:
 * Stripped oak logs made from oak logs on the cutting board
 * Pumpkin pie made from pumpkin, sugar and egg in the cooking pot
 
-All of the above recipes also have a page in either the cookbook or distiller book.
+All of the above recipes also have their own page in either the cookbook or distiller book.
 
 
 [Crop&Kettle-AddonExample-DP.zip](https://github.com/user-attachments/files/22302350/Crop.Kettle-AddonExample-DP.zip)
