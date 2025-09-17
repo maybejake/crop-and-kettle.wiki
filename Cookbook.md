@@ -10,7 +10,7 @@ Not a fan of the discoverability system? You can easily unlock every recipe and 
 Press `Escape` > `Data Packs...` > `Crop & Kettle` > `Settings`
 
 ### Navigation
-The cookbook has several features that make navigating it much easier than a normal book! The tabs on the right let you quickly navigate to each section in the cookbook. Also, if an ingredient in a recipe has another recipe in the cookbook, clicking on that ingredient will take you to the recipe for the ingredient!
+The tabs on the right let you quickly navigate to each section in the cookbook. Also, if an ingredient in a recipe has another recipe in the cookbook, clicking on that ingredient will take you to the recipe for the ingredient!
 
 Your current page is also saved after closing the book, so you will be on the same page when you open it again.
 
