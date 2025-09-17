@@ -1,4 +1,4 @@
-Crop & Kettle adds several new blocks that are used to craft the new recipes! This wiki will go over how to craft each one, and how to use them. This wiki will not include every recipe in the pack, you can see those by looking in the cookbook. Use the settings page in-game to unlock all the ingredients and recipes in the cookbook if you want to bypass the discovery system.
+Crop & Kettle adds several new blocks that are used to craft the new recipes and some new items! This wiki will go over how to craft each one, and how to use them. This wiki will not include every recipe in the pack, you can see those by looking in the cookbook. Use the settings page in-game to unlock all the ingredients and recipes in the cookbook if you want to bypass the discovery system.
 
 # Blocks
 * [Cooking Pot](https://github.com/maybejake/crop-and-kettle/wiki/Cooking-Pot)
