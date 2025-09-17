@@ -1,4 +1,4 @@
-The cutting board is a new block that, when used in conjunction with the knife tool, can be used to cut ingredients and turn them into new ones! The cutting board can also be used to turn meat into meat portions, which doubles their usage. Meat portions and meat can be used interchangeably in all Crop & Kettle recipes!
+The cutting board is a new block that, when used in conjunction with the knife, can be used to cut ingredients! The cutting board can also be used to turn meat into meat portions, which doubles their usage. Meat portions and meat can be used interchangeably in all Crop & Kettle recipes!
 
 Items are placed onto the cutting board with a right click, then right clicking it with a knife in your mainhand will cut the item if there's a recipe for it! Cutting boards can also be used to display items like item frames, with items being removed by either punching the cutting board or right clicking it without a knife in your mainhand.
 
