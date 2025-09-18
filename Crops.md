@@ -11,6 +11,8 @@ Rice is a little different to the other crops, as it must be planted in one bloc
 
 Note: This is a datapack, so these crops are technically entities. Be aware that placing huge amounts of them in an area will negatively impact your FPS! (we're talking several thousand of them)
 
+Another note: Due to the placement method used to place crops, they cannot currently be composted. This may change in a future update!
+
 ***
 
 ![b3ffb992658f63aa103b3dab7f03b7fdfd17c338](https://github.com/user-attachments/assets/4199d2e6-5be1-44a8-88df-8c6d4c692d6c)
