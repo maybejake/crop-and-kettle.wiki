@@ -7,7 +7,9 @@ Crop & Kettle adds 7 new crops for you to find and cultivate!
 
 Many of the new crops can be harvested by right-clicking them, reducing their growth stage by 2!
 
-Rice is a little different to the other crops, as it must be planted in one block deep water to grow. 
+Rice is a little different to the other crops, as it must be planted in one block deep water to grow.
+
+Note: This is a datapack, so these crops are technically entities. Be aware that placing huge amounts of them in an area will negatively impact your FPS! (We're talking several thousand of them)
 
 ***
 
