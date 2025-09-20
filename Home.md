@@ -25,7 +25,4 @@ Every item in Crop & Kettle has its own loot table, which can be used to give yo
 
 `/loot give @s loot cnk:<category>/<item>`
 
-There are several categories:
-* food
-* tools
-* other
+There are several categories; food, tools and other.
