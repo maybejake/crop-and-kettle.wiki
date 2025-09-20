@@ -19,3 +19,13 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 
 # Addons
 Want to make a datapack that adds new recipes to any Crop & Kettle's new blocks? Want to add Crop & Kettle compatibility to your datapack? Then checkout the [addons page](https://github.com/maybejake/crop-and-kettle/wiki/Addons)!
+
+# Commands
+Every item in Crop & Kettle has its own loot table, which can be used to give yourself the item!
+
+`/loot give @s loot cnk:<category>/<item>`
+
+There are several categories:
+* food
+* tools
+* other
