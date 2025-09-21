@@ -12,6 +12,6 @@ The example addon below adds new recipes to every block:
 All of the above recipes also have their own page in either the cookbook or distiller book.
 
 
-[CnK-AddonExample-DP.zip](https://github.com/user-attachments/files/22429324/CnK-AddonExample-DP.zip)
+[CnK-AddonExample-DP.zip](https://github.com/user-attachments/files/22451029/CnK-AddonExample-DP.zip)
 
 [CnK-AddonExample-RP.zip](https://github.com/user-attachments/files/22429325/CnK-AddonExample-RP.zip)
