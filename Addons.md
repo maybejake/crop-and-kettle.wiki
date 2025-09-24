@@ -11,6 +11,8 @@ The example addon below adds new recipes to every block:
 
 All of the above recipes also have their own page in either the cookbook or distiller book.
 
+Do note that all Crop & Kettle recipes take precendent over any added by an addon. This means that if your recipe has the same ingredients as one added by Crop & Kettle, it will not work.
+
 [CnK-AddonExample-DP.zip](https://github.com/user-attachments/files/22508931/CnK-AddonExample-DP.zip)
 
 [CnK-AddonExample-RP.zip](https://github.com/user-attachments/files/22429325/CnK-AddonExample-RP.zip)
