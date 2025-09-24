@@ -16,7 +16,7 @@ Rice is a little different to the other crops, as it must be planted in one bloc
 
 Note: This is a datapack, so these crops are technically entities. Be aware that placing huge amounts of them in an area will negatively impact your FPS! (we're talking several thousand of them)
 
-Another note: Due to the placement method used to place crops, they cannot currently be composted. This may change in a future update!
+Another note: As of v1.0.12, all Crop & Kettle seeds can be composted manually! Composting via a hopper is not yet supported, but may be added in the future alongside a rework on the seed placement system.
 
 ***
 
