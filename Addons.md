@@ -24,4 +24,4 @@ Are you sick of adding transparent backgrounds to all your textures? There's a h
 
 [cookbook_helper.zip](https://github.com/user-attachments/files/22537278/cookbook_helper.zip)
 
-Please read the `README.md` for a guide on how to use it!
+Please read its `README.md` for a guide on how to use it!
