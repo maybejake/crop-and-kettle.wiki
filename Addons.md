@@ -20,6 +20,6 @@ Do note that all Crop & Kettle recipes take precendent over any added by an addo
 # Helper Script
 Are you sick of adding transparent backgrounds to all your textures? There's a helper script! It's in the repository under `cookbook_helper`, but you there is also a zipped version of it below:
 
-[cookbook_helper.zip](https://github.com/user-attachments/files/22534622/cookbook_helper.zip)
+[cookbook_helper.zip](https://github.com/user-attachments/files/22534643/cookbook_helper.zip)
 
 Please read the `README.md` for a guide on how to use it!
