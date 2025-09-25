@@ -20,8 +20,8 @@ Both the datapack and resourcepack can be found in the repository under `addon_d
 [CnK-AddonExample-RP.zip](https://github.com/user-attachments/files/22429325/CnK-AddonExample-RP.zip)
 
 # Helper Script
-Are you sick of adding transparent backgrounds to all your textures? There's a helper script! It's in the repository under `addon_dev/cookbook_helper`, but there is also a zipped version of it below:
+Are you sick of adding transparent backgrounds to all your textures? There's a helper script! It's written in Python and is in the repository under `addon_dev/cookbook_helper`, but there is also a zipped version of it below:
 
-[cookbook_helper.zip](https://github.com/user-attachments/files/22537232/cookbook_helper.zip)
+[cookbook_helper.zip](https://github.com/user-attachments/files/22537278/cookbook_helper.zip)
 
 Please read the `README.md` for a guide on how to use it!
