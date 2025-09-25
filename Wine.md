@@ -1,6 +1,6 @@
 Wine is made using the distiller and basin! Each wine in Crop & Kettle has a unique effect, similar to potions in vanilla. However, the more time passes between the wine being made and the wine being drank increases the effect's potency! All wine is timestamped with the date of their creation, and you can use the [calendar](https://github.com/maybejake/crop-and-kettle/wiki/Calendar) to check the current date, or how old your wine is.
 
-Time is measured in years and days, with one day being one minecraft day, and one year being 8 minecraft days. See the [official Minecraft wiki](https://minecraft.wiki/w/Daylight_cycle) for more information on how time in-game relates to time in the real world. Wine ages regardless of where its stored, be it in your inventory, a chest, or in a [wine rack](https://github.com/maybejake/crop-and-kettle/wiki/Wine-Rack)!
+Time is measured in years and days, with one day being one minecraft day, and one year being 16 minecraft days. See the [official Minecraft wiki](https://minecraft.wiki/w/Daylight_cycle) for more information on how time in-game relates to time in the real world. Wine ages regardless of where its stored, be it in your inventory, a chest, or in a [wine rack](https://github.com/maybejake/crop-and-kettle/wiki/Wine-Rack)!
 
 Recipes for all of these can be found in the distiller book (Brewer's Digest), which can be found in shipwreck map chests.
 
