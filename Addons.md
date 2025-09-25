@@ -26,4 +26,4 @@ Are you sick of adding transparent backgrounds to all your textures? There's a h
 
 Please read its `README.md` for a guide on how to use it!
 
-A more complicated version of this script exists that handles everything, using a yaml file to read in recipes. However, its is an absolute mess and is specifically hard-coded to work for Crop & Kettle recipes. But I may convert this into a beet/bolt library for convenience of developers in the future!
+A more complicated version of this script exists that handles everything, using a yaml file to read in recipes. However, its is an absolute mess and is specifically hard-coded to work for Crop & Kettle recipes. However, I may convert this into a beet/bolt library for convenience of developers in the future!
