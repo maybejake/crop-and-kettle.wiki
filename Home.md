@@ -11,6 +11,7 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 * [Crops](https://github.com/maybejake/crop-and-kettle/wiki/Crops)
 * [Cornucopia](https://github.com/maybejake/crop-and-kettle/wiki/Cornucopia)
 * [Scarecrow](https://github.com/maybejake/crop-and-kettle/wiki/Scarecrow)
+* [Candy Bowl](https://github.com/maybejake/crop-and-kettle/wiki/Candy-Bowl)
 
 # Items
 * [Cookbook](https://github.com/maybejake/crop-and-kettle/wiki/Cookbook)
@@ -18,6 +19,7 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 * [Chef Hat](https://github.com/maybejake/crop-and-kettle/wiki/Chef-Hat)
 * [Wine](https://github.com/maybejake/crop-and-kettle/wiki/Wine)
 * [Milk Bottles](https://github.com/maybejake/crop-and-kettle/wiki/Milk-Bottles)
+* [Leaf Garland]()
 
 # Addons
 Want to make a datapack that adds new recipes to any Crop & Kettle's new blocks? Want to add Crop & Kettle compatibility to your datapack? Then checkout the [addons page](https://github.com/maybejake/crop-and-kettle/wiki/Addons)!
