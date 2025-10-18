@@ -9,6 +9,7 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 * [Calendar](https://github.com/maybejake/crop-and-kettle/wiki/Calendar)
 * [Wine Rack](https://github.com/maybejake/crop-and-kettle/wiki/Wine-Rack)
 * [Crops](https://github.com/maybejake/crop-and-kettle/wiki/Crops)
+* [Cornucopia](https://github.com/maybejake/crop-and-kettle/wiki/Cornucopia)
 
 # Items
 * [Cookbook](https://github.com/maybejake/crop-and-kettle/wiki/Cookbook)
