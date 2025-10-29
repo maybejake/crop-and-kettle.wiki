@@ -2,7 +2,9 @@ The distiller and basin are used to make new beverages! Like the cooking pot, in
 
 Most distiller recipes have a long crafting time of about one minecraft day, but some (such as beer) have shorter crafting times.
 
-Once the basin contains liquid, it can be removed by right clicking on it with a glass bottle. 
+Once the basin contains liquid, it can be removed by right clicking on it with a glass bottle.
+
+As of v1.1.7, distillers now function while their chunks are unloaded.
 
 # Recipes
 <img width="472" height="224" alt="vNwhXVHeUA" src="https://github.com/user-attachments/assets/79caab31-9733-4c98-9d15-c977c2cde59e" />
