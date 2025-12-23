@@ -13,16 +13,10 @@ All of the above recipes also have their own page in either the cookbook or dist
 
 Do note that all Crop & Kettle recipes take precendent over any added by an addon. This means that if your recipe has the same ingredients as one added by Crop & Kettle, it will not work.
 
-Both the datapack and resourcepack can be found in the repository under `addon_dev/cookbook_helper`, but there are also zipped versions below:
-
-[CnK-AddonExample-DP.zip](https://github.com/user-attachments/files/23101023/CnK-AddonExample-DP.zip)
-
-[CnK-AddonExample-RP.zip](https://github.com/user-attachments/files/23101024/CnK-AddonExample-RP.zip)
+Both the datapack and resourcepack can be found in the [repository](https://github.com/maybejake/crop-and-kettle/tree/main/addon_dev).
 
 # Helper Script
-Are you sick of adding transparent backgrounds to all your textures? There's a helper script! It's written in Python and is in the repository under `addon_dev/cookbook_helper`, but there is also a zipped version of it below:
-
-[cookbook_helper.zip](https://github.com/user-attachments/files/22537278/cookbook_helper.zip)
+Are you sick of adding transparent backgrounds to all your textures? There's a helper script! It's written in Python and is in the [repository](https://github.com/maybejake/crop-and-kettle/tree/main/addon_dev/cookbook_helper).
 
 Please read its `README.md` for a guide on how to use it!
 
