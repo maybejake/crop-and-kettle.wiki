@@ -16,6 +16,8 @@ Your current page is also saved after closing the book, so you will be on the sa
 
 You may notice that when navigating the cookbook, a white border around the GUI will rapidly appear then disappear. This is sadly an unfortunate side effect of how Mojang made dialogs work, there is currently no vanilla workaround for it. If you want to remove it, I recommend downloading the [unjank](https://modrinth.com/mod/unjank) mod!
 
+As of v1.2, a "return" button has been added to make navigating between recipes easier! When clicking on an ingredient in a recipe to view its own recipe, a button will appear in the bottom right. Click this will return you to the original recipe you were on!
+
 # Recipe
 <img width="472" height="224" alt="swYAOd0eLG" src="https://github.com/user-attachments/assets/600bc443-b604-44d1-b93c-84eac287b2f5" />
 
