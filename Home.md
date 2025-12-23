@@ -12,6 +12,7 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 * [Cornucopia (Autumn Harvest)](https://github.com/maybejake/crop-and-kettle/wiki/Cornucopia)
 * [Scarecrow (Autumn Harvest)](https://github.com/maybejake/crop-and-kettle/wiki/Scarecrow)
 * [Candy Bowl (Autumn Harvest)](https://github.com/maybejake/crop-and-kettle/wiki/Candy-Bowl)
+* [Pail (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Pail-(Feast-of-Winter))
 
 # Items
 * [Cookbook](https://github.com/maybejake/crop-and-kettle/wiki/Cookbook)
