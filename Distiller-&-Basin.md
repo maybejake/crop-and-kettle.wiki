@@ -6,6 +6,8 @@ Once the basin contains liquid, it can be removed by right clicking on it with a
 
 As of v1.1.7, distillers now function while their chunks are unloaded.
 
+As of v1.2, distillers can output the byproducts of its recipes straight into a container if one is present on the output side of the block. 
+
 # Recipes
 <img width="472" height="224" alt="vNwhXVHeUA" src="https://github.com/user-attachments/assets/79caab31-9733-4c98-9d15-c977c2cde59e" />
 
