@@ -4,6 +4,7 @@ Some food items in Crop & Kettle may have special appearances when placed on a p
 
 # Recipe
 Note: The slabs can be made from any kind of wood.
+
 <img width="468" height="222" alt="image" src="https://github.com/user-attachments/assets/0c9a3912-8167-4026-943c-2d2f6bd64aa6" />
 
 # Screenshot
