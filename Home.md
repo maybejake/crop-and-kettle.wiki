@@ -23,7 +23,7 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 * [Wine](https://github.com/maybejake/crop-and-kettle/wiki/Wine)
 * [Milk Bottles](https://github.com/maybejake/crop-and-kettle/wiki/Milk-Bottles)
 * [Leaf Garland (Autumn Harvest)](https://github.com/maybejake/crop-and-kettle/wiki/Leaf-Garland)
-* [Gift Box (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Gift-Box-(Feast-of-Winter))
+* [Gift Box (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Gift-Box)
 * [Spirit Sprite (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Spirit-Sprite)
 
 # Addons
