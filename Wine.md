@@ -22,4 +22,4 @@ Recipes for all of these can be found in the distiller book (Brewer's Digest), w
 | <img alt="apple_cider" src="https://github.com/user-attachments/assets/ea31f946-9427-4707-b1c5-ba4992205ff5" /> | Apple Cider | 60 seconds of health boost, increases by 60 seconds per year aged, amplification increases every 10 years, no cap |
 | <img alt="mulled_wine_big" src="https://github.com/user-attachments/assets/aca5e868-6356-4fe2-be84-ccb779f08a24" /> | Mulled Wine | 30 seconds of regeneration, increases by 30 seconds per year aged |
 
-*WARNING: Creeping wine explodes multiple times when sufficiently aged, that means it WILL destroy any items or blocks dropped with subsequent explosions.
+***WARNING: Creeping wine explodes multiple times when sufficiently aged, that means it WILL destroy any items or blocks dropped with subsequent explosions.**
