@@ -11,7 +11,7 @@ Recipes for all of these can be found in the distiller book (Brewer's Digest), w
 | <img alt="blessing_wine" src="https://github.com/user-attachments/assets/42b48d90-da4e-40ca-b1f1-94fb33183b52" /> | Blessing Wine | 1 minute of luck, increased by 1 minute per year aged, amplification increases every 10 years to a maximum of 3 |
 | <img alt="breezing_wine" src="https://github.com/user-attachments/assets/46345cf2-1add-4660-930d-d870af40a088" /> | Breezing Wine | 1 minute of speed and jump boost, increased by 1 minute per year aged, amplification increases every 10 years, no cap |
 | <img alt="chorus_wine" src="https://github.com/user-attachments/assets/51da4f43-2a43-4746-8d8b-0442f16bc342" /> | Chorus Wine | Teleports the player 32 blocks in a random direction, increased by 32 blocks per year aged |
-| <img  alt="creeping_wine" src="https://github.com/user-attachments/assets/12d381dd-fef6-477a-a0b2-addc27129416" /> | Creeping Wine | Thrown like a snowball and explodes on impact, explosion increases per year aged |
+| <img  alt="creeping_wine" src="https://github.com/user-attachments/assets/12d381dd-fef6-477a-a0b2-addc27129416" /> | Creeping Wine* | Thrown like a snowball and explodes on impact, explosion increases per year aged |
 | <img alt="diving_wine" src="https://github.com/user-attachments/assets/50af87ee-06c0-4952-a557-652db1d9adff" /> | Diving Wine | 1 minute of water breathing and dolphin's grace, increased by 1 minute per year aged |
 | <img alt="gleaming_wine" src="https://github.com/user-attachments/assets/a466db43-a8b3-4011-b3a4-77542896ef16" /> | Gleaming Wine | 2 minutes of absorption and 5 seconds of regeneration 2, increases by 1 minute and 5 seconds per year aged, respectively |
 | <img alt="glow_berry_wine" src="https://github.com/user-attachments/assets/bda5d2df-a7b9-4143-b925-cd8afe70c768" /> | Glow Berry Wine | Makes entities in an 8 block radius glow, radius increases by 2 blocks per year aged |
@@ -21,3 +21,5 @@ Recipes for all of these can be found in the distiller book (Brewer's Digest), w
 | <img alt="sweet_berry_wine" src="https://github.com/user-attachments/assets/d215fcd3-98c8-4831-80c5-6d1333447bce" /> | Sweet Berry Wine | 30 seconds of strength, increases by 30 seconds per year aged |
 | <img alt="apple_cider" src="https://github.com/user-attachments/assets/ea31f946-9427-4707-b1c5-ba4992205ff5" /> | Apple Cider | 60 seconds of health boost, increases by 60 seconds per year aged, amplification increases every 10 years, no cap |
 | <img alt="mulled_wine_big" src="https://github.com/user-attachments/assets/aca5e868-6356-4fe2-be84-ccb779f08a24" /> | Mulled Wine | 30 seconds of regeneration, increases by 30 seconds per year aged |
+
+*WARNING: Creeping wine explodes multiple times when sufficiently aged, that means it WILL destroy any items or blocks dropped with subsequent explosions.
