@@ -35,3 +35,9 @@ Every item in Crop & Kettle has its own loot table, which can be used to give yo
 `/loot give @s loot cnk:<category>/<item>`
 
 There are several categories; food, tools and other.
+
+# Admin Panel
+Version 1.2.10 onwards has an admin panel included. This can be accessed by running `/function cnk:admin_panel` and will allow you to modify certain aspects of the pack. Currently you can:
+- Toggle dynamic command feedback, a setting that will disable the `send_command_feedback` gamerule when someone has a cookbook open. This prevents turning pages in the cookbook from spamming the chat. Dynamic command feedback can also be toggled using `/function dcf:on` and `/function dcf:off`. This setting also applies to other datapacks of mine that use a dialog book, such as [Jake's Build Tools](https://github.com/maybejake/Jakes-Build-Tools).
+- Modify how many days are in a year. This specifically affects the [wine aging mechanic](https://github.com/maybejake/crop-and-kettle/wiki/Wine). 
+- Disable specific wines. Disabling a wine will not online disable the wine's functionality, but also disable its crafting recipe and page in the distiller book.
