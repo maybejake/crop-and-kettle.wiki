@@ -1,4 +1,4 @@
-Fizz is a trader entity added in Spring Oddities that can be found in a new structure in certain! He trades emeralds for meat and vegetables, but can also offer up to 4 special trades every 3 days. These special trades offer a lily pad parcel in exchange for a recipe you've unlocked in your cookbook.
+Fizz is a trader entity added in Spring Oddities that can be found in a new structure in certain biomes! He trades emeralds for meat and vegetables, but can also offer up to 4 special trades every 3 days. These special trades offer a lily pad parcel in exchange for a recipe you've unlocked in your cookbook.
 
 Lily pad parcels, when opened, contain a small payment for the food given as well as an ingredient you've yet to unlock in the cookbook. Occasionally, you may receive special rewards exclusive to lily pad parcels!
 
