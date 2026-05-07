@@ -13,7 +13,10 @@ Fizz's huts have 4 variants, that can be found in the following biomes:
 # Trades
 <img alt="fizz_trades" src="https://github.com/user-attachments/assets/2ca436b2-8970-470f-b9ff-c678f25c4f86" />
 
+# The frog himself
+<img alt="fizz_screenshot" src="https://github.com/user-attachments/assets/99735feb-167f-4346-911f-39df40338c04" />
 
-# Screenshot
+
+# Structure
 <img alt="fizz_hut" src="https://github.com/user-attachments/assets/c3c32c66-235d-49b1-af5f-562c13cec3e7" />
 
