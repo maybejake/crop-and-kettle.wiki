@@ -6,5 +6,7 @@ Spirit sprites tend to be found around something known as the Booze. It has been
 
 Also, shift-right clicking a spirit sprite in the air will release it! Who knows what mischief it'll get up to then!
 
+As of v1.3.0, shift-right clicking a spirit sprite on a distiller will instantly complete the distillation process.
+
 # Demonstration
 https://github.com/user-attachments/assets/3b38f132-c48c-4a6b-b81d-ae8317fb2782
