@@ -1,0 +1,19 @@
+Fizz is a trader entity added in Spring Oddities that can be found in a new structure in certain! He trades emeralds for meat and vegetables, but can also offer up to 4 special trades every 3 days. These special trades offer a lily pad parcel in exchange for a recipe you've unlocked in your cookbook.
+
+Lily pad parcels, when opened, contain a small payment for the food given as well as an ingredient you've yet to unlock in the cookbook. Occasionally, you may receive special rewards exclusive to lily pad parcels!
+
+Fizz's huts have 4 variants, that can be found in the following biomes:
+|Variant|Biomes|
+|---|---|
+| Dark oak | Dark oak forest |
+| Mangrove | Mangrove swamp |
+| Snowy | Snowy plains, snowy taiga, ice spikes |
+| Swamp | Swamp |
+
+# Trades
+<img alt="fizz_trades" src="https://github.com/user-attachments/assets/2ca436b2-8970-470f-b9ff-c678f25c4f86" />
+
+
+# Screenshot
+<img alt="fizz_hut" src="https://github.com/user-attachments/assets/c3c32c66-235d-49b1-af5f-562c13cec3e7" />
+
