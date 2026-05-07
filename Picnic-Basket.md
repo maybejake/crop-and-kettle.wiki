@@ -1,4 +1,4 @@
-The picnic basket is a new method of storing and carrying large amounts of food (256 items), added in Spring Oddities. Placing them down and right clicking on them with some food will insert it into the picnic basket. Right click again with an empty hand to remove the last inserted food item. Shift right clicking will insert or remove a stack of food items from the picnic basket.
+The picnic basket is a new method of storing and carrying large amounts of food (up to 256 items), added in Spring Oddities. Placing them down and right clicking on them with some food will insert it into the picnic basket. Right click again with an empty hand to remove the last inserted food item. Shift right clicking will insert or remove a stack of food items from the picnic basket.
 
 The contents of the picnic basket are displayed on its tooltip, in the same format as a shulker box.
 
