@@ -4,7 +4,7 @@ Magically aged wines will be marked as "spirited", the creation date on the item
 
 Spirit sprites tend to be found around something known as the Booze. It has been said that some copies of the Brewer's Digest can contain notes on how to find such a creature. But be warned, they can be difficult to deal with.
 
-Also, shift-right clicking a spirit sprite in the air will release it! Who knows what mischief it'll get up to then!
+Also, shift-right clicking a spirit sprite in the air will release it. Who knows what mischief it'll get up to then!
 
 As of v1.3.0, shift-right clicking a spirit sprite on a distiller will instantly complete the distillation process.
 
