@@ -27,6 +27,7 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 * [Gift Box (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Gift-Box)
 * [Spirit Sprite (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Spirit-Sprite)
 * [Fortune Cookie (Spring Oddities)](https://github.com/maybejake/crop-and-kettle/wiki/Fortune-Cookie)
+* [Specialty Cake & Piping Bag (Celebrations)](https://github.com/maybejake/crop-and-kettle/wiki/Specialty-Cake-&-Piping-Bag)
 
 # Entities
 * [Fizz (Spring Oddities)](https://github.com/maybejake/crop-and-kettle/wiki/Fizz)
