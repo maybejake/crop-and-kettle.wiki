@@ -26,7 +26,7 @@ Crop & Kettle adds several new blocks that are used to craft the new recipes and
 * [Leaf Garland (Autumn Harvest)](https://github.com/maybejake/crop-and-kettle/wiki/Leaf-Garland)
 * [Gift Box (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Gift-Box)
 * [Spirit Sprite (Feast of Winter)](https://github.com/maybejake/crop-and-kettle/wiki/Spirit-Sprite)
-* [Fortune Cookie (Spring Oddities)](https://github.com/maybejake/crop-and-kettle/wiki/Picnic-Basket)
+* [Fortune Cookie (Spring Oddities)](https://github.com/maybejake/crop-and-kettle/wiki/Fortune-Cookie)
 
 # Entities
 * [Fizz (Spring Oddities)](https://github.com/maybejake/crop-and-kettle/wiki/Fizz)
